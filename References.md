@@ -3,3 +3,4 @@
 - http://stackoverflow.com/questions/24104313/how-to-delay-in-java
 - http://stackoverflow.com/questions/1359689/how-to-send-http-request-in-java
 - http://stackoverflow.com/questions/15655012/how-final-keyword-works
+- http://stackoverflow.com/questions/25011927/how-to-get-response-body-using-httpurlconnection-when-code-other-than-2xx-is-re
