@@ -5,3 +5,6 @@
 - http://stackoverflow.com/questions/15655012/how-final-keyword-works
 - http://stackoverflow.com/questions/25011927/how-to-get-response-body-using-httpurlconnection-when-code-other-than-2xx-is-re
 - http://stackoverflow.com/questions/6684665/java-byte-array-to-string-to-byte-array
+- Copycat.io documentation
+- Catalyst documentation
+- Java documentation
