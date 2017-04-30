@@ -10,6 +10,7 @@
 - http://stackoverflow.com/questions/3269445/executorservice-how-to-wait-for-all-tasks-to-finish
 - http://stackoverflow.com/questions/7518803/wait-for-threads-to-complete-before-continuing
 - http://stackoverflow.com/questions/34066387/test-to-force-a-race-condition-using-cowntdownlatch-causes-java-lang-illegalmoni
+- http://tldp.org/LDP/Bash-Beginners-Guide/html/sect_02_01.html
 - Copycat.io documentation
 - Catalyst documentation
 - Java documentation
