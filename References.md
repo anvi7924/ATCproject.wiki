@@ -5,6 +5,8 @@
 - http://stackoverflow.com/questions/15655012/how-final-keyword-works
 - http://stackoverflow.com/questions/25011927/how-to-get-response-body-using-httpurlconnection-when-code-other-than-2xx-is-re
 - http://stackoverflow.com/questions/6684665/java-byte-array-to-string-to-byte-array
+- http://stackoverflow.com/questions/5853167/runnable-with-a-parameter
+- http://stackoverflow.com/questions/6098685/running-multiple-threads-concurrently
 - Copycat.io documentation
 - Catalyst documentation
 - Java documentation
