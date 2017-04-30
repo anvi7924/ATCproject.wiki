@@ -7,6 +7,10 @@
 - http://stackoverflow.com/questions/6684665/java-byte-array-to-string-to-byte-array
 - http://stackoverflow.com/questions/5853167/runnable-with-a-parameter
 - http://stackoverflow.com/questions/6098685/running-multiple-threads-concurrently
+- http://stackoverflow.com/questions/3269445/executorservice-how-to-wait-for-all-tasks-to-finish
+- http://stackoverflow.com/questions/7518803/wait-for-threads-to-complete-before-continuing
+- http://stackoverflow.com/questions/34066387/test-to-force-a-race-condition-using-cowntdownlatch-causes-java-lang-illegalmoni
 - Copycat.io documentation
 - Catalyst documentation
 - Java documentation
+- Oracle documentation
